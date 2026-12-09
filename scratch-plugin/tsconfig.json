@@ -1,0 +1,57 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "lib/types"
+  },
+  "include": [
+    "src"
+  ],
+  "references": [
+    {
+      "path": "../vendor/cosmokit"
+    },
+    {
+      "path": "../vendor/cordis"
+    },
+    {
+      "path": "../vendor/schemastery"
+    },
+    {
+      "path": "../packages/llm/llm"
+    },
+    {
+      "path": "../packages/core/tools"
+    },
+    {
+      "path": "../packages/core/agent"
+    },
+    {
+      "path": "../packages/shell/shell"
+    },
+    {
+      "path": "../packages/jobs/jobs"
+    },
+    {
+      "path": "../packages/core/system-prompt"
+    },
+    {
+      "path": "../packages/shell/shell-env"
+    },
+    {
+      "path": "../packages/interaction/user-approval"
+    },
+    {
+      "path": "../packages/sandbox/sandbox"
+    },
+    {
+      "path": "../packages/sandbox/sandbox-policy"
+    },
+    {
+      "path": "../packages/session/working-directory"
+    },
+    {
+      "path": "../packages/subprocess/subprocess"
+    }
+  ]
+}
