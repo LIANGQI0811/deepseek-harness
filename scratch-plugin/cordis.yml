@@ -1,6 +1,10 @@
 - insert:
-    - id: hello
-      name: './src/my-plugin.ts'
+    - id: greet
+      name: './src/greet-tool.ts'
       config:
         greeting: 'Hi there'
+        maxRetries: 5
+    - id: count-words
+      name: './src/file-stats.ts'
+      config:
         maxRetries: 5
